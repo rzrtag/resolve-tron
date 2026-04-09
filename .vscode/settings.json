@@ -1,0 +1,68 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "**/CVS": true,
+    "**/.ruby-lsp": true
+  },
+  "hide-files.files": [],
+
+  // Markdown Preview Configuration - Accessibility Optimized
+  "markdown.preview.fontSize": 15,
+  "markdown.preview.lineHeight": 1.6,
+  "markdown.preview.scrollPreviewWithEditor": true,
+  "markdown.preview.scrollEditorWithPreview": true,
+  "markdown.preview.doubleClickToSwitchToEditor": true,
+
+  // Markdown All in One Specific Styling
+  "markdown.extension.toc.levels": "2..6",
+  "markdown.extension.preview.autoShowPreviewToSide": false,
+  "markdown.extension.print.absoluteImgPath": false,
+  "markdown.extension.tableFormatter.enabled": true,
+
+  // inlineMark Preview Configuration
+  "inlinemark.preview.enabled": true,
+  "inlinemark.preview.inheritEditorTheme": true,
+  "inlinemark.preview.typography.control": "manual",
+  "inlinemark.preview.fontSizeBase": 15,
+  "inlinemark.preview.maxHeadingSizeDelta": 2,
+  "inlinemark.preview.semanticStyling": true,
+  "inlinemark.preview.headingScale": [1.13, 1.10, 1.07, 1.03, 1.01, 1.00],
+  "inlinemark.preview.lineHeight": 1.62,
+  "inlinemark.preview.useNativeColors": true,
+
+  // Core Typography Rule: Max 2pt size difference between all heading levels
+  "markdown.styles": [
+    "body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif; font-size: 15px; line-height: 1.62; }",
+    "h1 { font-size: 17px !important; font-weight: 700; letter-spacing: -0.02em; margin: 1.4em 0 0.7em; }",
+    "h2 { font-size: 16.5px !important; font-weight: 600; letter-spacing: -0.01em; margin: 1.2em 0 0.6em; }",
+    "h3 { font-size: 16px !important; font-weight: 600; margin: 1em 0 0.5em; }",
+    "h4 { font-size: 15.5px !important; font-weight: 500; margin: 0.9em 0 0.45em; }",
+    "h5 { font-size: 15.2px !important; font-weight: 500; margin: 0.8em 0 0.4em; }",
+    "h6 { font-size: 15px !important; font-weight: 500; font-style: italic; margin: 0.7em 0 0.35em; }",
+    "p, li, td, th { font-size: 15px; margin: 0.75em 0; }",
+    "code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14.2px; }",
+    "pre { margin: 1.1em 0; }",
+    "",
+    "/* Accessible semantic differentiation (no size reliance) */",
+    "h1 { border-bottom: 1px solid var(--vscode-textSeparator-foreground); padding-bottom: 0.35em; }",
+    "h2 { opacity: 0.96; }",
+    "h3 { opacity: 0.92; padding-left: 0.2em; }",
+    "h4 { opacity: 0.88; padding-left: 0.4em; }",
+    "h5 { opacity: 0.84; padding-left: 0.6em; }",
+    "h6 { opacity: 0.80; padding-left: 0.8em; }",
+    "",
+    "/* Theme native color integration */",
+    "body { color: var(--vscode-editor-foreground); background-color: var(--vscode-editor-background); }",
+    "h1, h2, h3, h4, h5, h6 { color: var(--vscode-editor-foreground); }",
+    "a { color: var(--vscode-textLink-foreground); }",
+    "a:hover { color: var(--vscode-textLink-activeForeground); }",
+    "code { color: var(--vscode-textPreformat-foreground); background-color: var(--vscode-textBlockQuote-background); }",
+    "pre { background-color: var(--vscode-editor-background); border: 1px solid var(--vscode-widget-border); }",
+    "blockquote { border-left: 3px solid var(--vscode-textSeparator-foreground); padding-left: 1em; opacity: 0.88; }",
+    "hr { border: none; border-top: 1px solid var(--vscode-textSeparator-foreground); }"
+  ]
+}

@@ -1,0 +1,32 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Deep Learning / AI
+*.pt
+*.pth
+*.gguf
+*.bin
+models/
+whisper_cache/
+huggingface/
+
+# Resolve / Media
+*.wav
+*.mp4
+*.mov
+*.srt
+temp/
+
+# Pipeline & Binary Outputs
+.cache/
+*.exe

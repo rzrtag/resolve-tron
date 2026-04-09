@@ -1,0 +1,25 @@
+{
+  "notes": "Markdown Typography Configuration for Kilo TUI",
+  "ui": {
+    "markdown": {
+      "headingScale": "minimal",
+      "maxHeadingSizeDifference": 2,
+      "semanticDifferentiation": true,
+      "themeInheritColors": true,
+      "fontSizeBase": 15,
+      "lineHeight": 1.62
+    }
+  },
+  "tui": {
+    "preview": {
+      "markdown": {
+        "h1": { "fontSize": 17, "weight": 700, "borderBottom": true },
+        "h2": { "fontSize": 16.5, "weight": 600 },
+        "h3": { "fontSize": 16, "weight": 600 },
+        "h4": { "fontSize": 15.5, "weight": 500 },
+        "h5": { "fontSize": 15.2, "weight": 500 },
+        "h6": { "fontSize": 15, "weight": 500, "italic": true }
+      }
+    }
+  }
+}
